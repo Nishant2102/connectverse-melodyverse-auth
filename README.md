@@ -60,7 +60,7 @@ connectverse-melodyverse-auth/
 
 ### 📦 1. Clone the Repository
 ```bash
-git clone https://github.com/yourusername/connectverse-melodyverse-auth.git
+git clone https://github.com/Nishant2102/connectverse-melodyverse-auth.git
 cd connectverse-melodyverse-auth
 ```
 
@@ -74,7 +74,7 @@ npm install
 ```env
 PORT=5000
 MONGO_URI=your_mongodb_connection_string
-JWT_SECRET=your_secret_key
+JWT_SECRET=replace_with_your_own_random_local_secret
 ```
 
 Start the backend server:
@@ -83,6 +83,8 @@ npm start
 ```
 
 ### 🎨 3. Frontend Setup (MelodyVerse)
+
+Open a second terminal at the repository root. Leave the API running in the first terminal.
 ```bash
 cd client
 npm install
